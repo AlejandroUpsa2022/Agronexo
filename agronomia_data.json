@@ -1,0 +1,30 @@
+[
+  {
+    "tema": "Ganado Vacuno - Esquema de Vacunación",
+    "informacion": "Vacunas esenciales: Aftosa (cada 6 meses según calendario oficial), Carbunco sintomático/Mancha (a los 3-4 meses de edad), y Brucelosis (hembras entre 3 y 8 meses). Revacunar anualmente contra complejo respiratorio bovino."
+  },
+  {
+    "tema": "Ganado Vacuno - Nutrición y Requerimientos",
+    "informacion": "Vacas lecheras requieren alta fibra detergente neutra (FDN 28-32%), proteína bruta (16-18%) y energía neta de lactancia. Terneros recién nacidos deben consumir calostro (10% de su peso vivo) en las primeras 6 horas de vida."
+  },
+  {
+    "tema": "Ganado Vacuno - Manejo por Edad y Etapas",
+    "informacion": "Etapas: 0-2 meses (Lactancia/Calostrado), 2-12 meses (Destete y Desarrollo), 12-15 meses (Vaquillonas para primer servicio con ~330 kg peso vivo), Vacas en producción y Vacas secas (60 días previo al parto)."
+  },
+  {
+    "tema": "Avicultura - Pollos de Engorde y Nutrición",
+    "informacion": "Dieta por etapas: Pre-inicio (días 1-10, 22-23% proteína), Inicio (días 11-24, 20-21% proteína) y Finalización (día 25 al sacrificio, 18-19% proteína con mayor aporte energético). Nutrientes clave: Metionina, Lisina, Calcio y Fósforo."
+  },
+  {
+    "tema": "Avicultura - Vacunación en Pollos",
+    "informacion": "Plan básico: Día 1 en incubadora (Marek y Gumboro). Días 7-10 (Newcastle + Bronquitis Infecciosa vía ocular o agua). Refuerzo de Gumboro a los 14-18 días según prevalencia de zona."
+  },
+  {
+    "tema": "Cultivo - Roya del Café",
+    "informacion": "Causada por Hemileia vastatrix. Manejo: Fungicidas a base de cobre, podas de ventilación y nutrición balanceada con nitrógeno y potasio."
+  },
+  {
+    "tema": "Cultivo - Riego y Nutrición en Maíz",
+    "informacion": "Requerimiento hídrico crítico entre floración y llenado de grano. pH ideal del suelo: 6.0 a 7.2. Requiere alto aporte de Nitrógeno (N) y Fósforo (P) a la siembra."
+  }
+]
